@@ -1,0 +1,13 @@
+[project]
+name = "stacktrace-ai"
+version = "0.1.0"
+description = "Explain errors instantly using local OSS LLMs via Ollama."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31.0"]
+
+[project.scripts]
+stacktrace = "stacktrace_ai.cli:main"
+
+[tool.setuptools]
+packages = ["stacktrace_ai"]
