@@ -44,9 +44,6 @@ htmlcov/
 # Logs
 *.log
 
-# Demo outputs
-demo/*.gif
-
 # Local / secrets
 .env
 .env.*
